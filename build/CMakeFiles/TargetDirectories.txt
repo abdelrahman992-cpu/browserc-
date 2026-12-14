@@ -1,0 +1,3 @@
+/home/da/Desktop/browserc++/build/CMakeFiles/AdvancedBrowser.dir
+/home/da/Desktop/browserc++/build/CMakeFiles/edit_cache.dir
+/home/da/Desktop/browserc++/build/CMakeFiles/rebuild_cache.dir
